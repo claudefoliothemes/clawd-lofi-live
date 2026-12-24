@@ -1,0 +1,24 @@
+{
+  "name": "clawd-lofi-live",
+  "version": "0.1.0",
+  "description": "A small room on a rainy night in pixel art, drawn live on your graphics card. One Clawd works at a desk in purple headphones, nodding to the beat, with a lamp and a mug that steams. Another has sunk into a beanbag with a book, and a third is asleep on the window seat under a blanket. Rain runs down a big window over the city, a record turns, notes drift up from it, and string lights glow along the wall. Move the pointer to warm the lamps, and press for a burst of notes and a wave. An unofficial fan theme. With quiet sound: rain, soft vinyl crackle, and slow warm chords.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/clawd-lofi-live",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "clawd",
+    "fan-theme",
+    "pixel-art",
+    "snow",
+    "winter",
+    "christmas",
+    "cozy",
+    "live"
+  ],
+  "repository": "https://github.com/claudefoliothemes/clawd-lofi-live"
+}

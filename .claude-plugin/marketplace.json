@@ -1,0 +1,17 @@
+{
+  "name": "clawd-lofi-live",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "An unofficial Clawd fan theme for the Claude Code desktop app: three pixel Clawds in a cozy room on a rainy night."
+  },
+  "plugins": [
+    {
+      "name": "clawd-lofi-live",
+      "source": "./",
+      "description": "An unofficial fan theme: three pixel Clawds in a small room on a rainy night, one working in headphones, one reading, and one asleep by the window."
+    }
+  ]
+}
